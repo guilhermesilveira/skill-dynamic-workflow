@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dynamic Workflow"
+  short_description: "Build and run adaptive workflows with checkpoints"
+  default_prompt: "Use $dynamic-workflow to build and run a small adaptive workflow in code for this goal, with persisted progress and independent verification."
