@@ -10,7 +10,7 @@ Na pasta do projeto, execute:
 npx skills@latest add guilhermesilveira/skill-dynamic-workflow --skill dynamic-workflow --agent codex
 ```
 
-O comando instala a skill no projeto atual. Se o repositório estiver privado, é necessário ter acesso autenticado a ele no GitHub.
+O comando instala a skill no projeto atual.
 
 Para conferir as skills disponíveis antes de instalar:
 
